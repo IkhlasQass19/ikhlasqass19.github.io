@@ -1,5 +1,7 @@
 # Ikhlas Qassimi · engineering portfolio
 
+[2027 roadmap](ROADMAP.md)
+
 A dark-first, responsive engineering portfolio built with the Next.js App Router, TypeScript, Tailwind CSS, Framer Motion, Lucide, and Three.js. The static export includes the case studies, project imagery, fonts and downloadable résumé.
 
 ## Run locally
